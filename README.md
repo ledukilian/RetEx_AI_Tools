@@ -13,6 +13,7 @@
 - [Version Composer 2](https://ledukilian.github.io/RetEx_AI_Tools/demo_app/1_composer_version/index.html)
 - [Version Claude Sonnet 4.6](https://ledukilian.github.io/RetEx_AI_Tools/demo_app/2_claude_sonnet_version/index.html)
 - [Version Claude Opus 4.6](https://ledukilian.github.io/RetEx_AI_Tools/demo_app/3_claude_opus_version/index.html)
+- [ReMynd](https://remyndai.com) - Application de bureau macOS qui donne à votre ordinateur une mémoire photographique locale pour vous et vos agents IA. Capture les fenêtres actives et transcrit l'audio localement sur votre Mac, stocké sur votre ordinateur par défaut.
 
 ### 🌳 Arborescence du projet
 
